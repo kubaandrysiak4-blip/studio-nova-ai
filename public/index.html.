@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>Studio Nova AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="logo">SN</div>
+      <div>
+        <h1>Studio Nova</h1>
+        <p>Asystent obsługi klienta AI</p>
+      </div>
+      <span class="status">Online</span>
+    </header>
+
+    <section class="chat" id="chat">
+      <div class="message bot">
+        Cześć! Witaj w Studio Nova. 
+        W czym mogę Ci dzisiaj pomóc?
+      </div>
+    </section>
+
+    <form id="chat-form" class="input-area">
+      <input
+        id="message-input"
+        type="text"
+        placeholder="Napisz wiadomość..."
+        maxlength="2000"
+        autocomplete="off"
+        required
+      >
+      <button type="submit">Wyślij</button>
+    </form>
+
+    <footer>Studio Nova AI · Demo 1.0</footer>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
